@@ -57,67 +57,39 @@
   }
   h1,h2,h3,h4,h5,h6 { font-family: "Oswald", serif;}
 
-  .css-z4tvxy-StyledDropdownButton-button-button-default-default-caret-caret-caretDown-caretDown-AppHeaderQuickNewButton-button-button-medium-gray-gray {
-    display: block;
-    position: relative;
-    border: 0px;
-    cursor: pointer;
-    height: 27px;
-    line-height: 27px;
-    font-size: 12px;
-    font-weight: 600;
-    border-radius: 20px;
-    padding: 0px 24px 0px 14px;
-    background-color: rgb(144, 23, 168);
-    color: rgb(255, 255, 255);
-    margin-right: 8px;
-}
+/* Decap renames its generated classes between releases. Target components by
+   the name inside the class ([class*="-Name"]) instead of the generated hash.
+   The two .css-<hash>-ViewControlsButton rules and .css-p8138j-FieldLabel keep
+   their hash because it is the only thing that tells one state from another;
+   if Decap changes them they simply stop applying. */
 
-a,.css-b18hzq-AppHeaderNavLink-AppHeaderButton-button-button-buttonActive-buttonActive-buttonActive-buttonActive-buttonActive-buttonActive-buttonActive-buttonActive-AppHeaderButton-AppHeaderButton.header-link-active .e1jeq5dr0, 
-.css-b18hzq-AppHeaderNavLink-AppHeaderButton-button-button-buttonActive-buttonActive-buttonActive-buttonActive-buttonActive-buttonActive-buttonActive-buttonActive-AppHeaderButton-AppHeaderButton.header-link-active,
-.css-1bbwdvf-ViewControlsButton-button-button 
-{
+a,
+.css-1bbwdvf-ViewControlsButton-button-button /* active view button */ {
     color: rgb(144, 23, 168);
 }
 
-.css-mt2v94-SidebarNavLink-sidebarNavLinkActive-sidebarNavLinkActive-SidebarNavLink-SidebarNavLink:hover, .css-mt2v94-SidebarNavLink-sidebarNavLinkActive-sidebarNavLinkActive-SidebarNavLink-SidebarNavLink:active, .css-mt2v94-SidebarNavLink-sidebarNavLinkActive-sidebarNavLinkActive-SidebarNavLink-SidebarNavLink.sidebar-active {
+[class*="-SidebarNavLink"]:hover,
+[class*="-SidebarNavLink"]:active,
+[class*="-SidebarNavLink"].sidebar-active {
     color: rgb(144, 23, 168);
     background-color: rgb(232, 245, 254);
     border-left-color: rgb(144, 23, 168);
 }
-.css-1mpi08-InputContainer {
-    border-radius:20px;
+
+[class*="-InputContainer"] {
+    border-radius: 20px;
     display: flex;
-    -webkit-box-align: center;
     align-items: center;
     position: relative;
 }
-.css-lk98m2-SearchContainer {
+
+[class*="-SearchContainer"] {
     margin: 0px 12px;
-    border-radius:20px;
+    border-radius: 20px;
     position: relative;
 }
 
-.css-13o1h2c-ButtonRound-button-button-EditorToggle {
-    border: 0px;
-    cursor: pointer;
-    box-shadow: rgba(68, 74, 87, 0.15) 0px 2px 6px 0px, rgba(68, 74, 87, 0.3) 0px 1px 3px 0px;
-    background-color: rgb(255, 255, 255);
-    color: rgb(144, 23, 168);
-    border-radius: 32px;
-    display: flex
-;
-    -webkit-box-pack: center;
-    justify-content: center;
-    -webkit-box-align: center;
-    align-items: center;
-    width: 40px;
-    height: 40px;
-    padding: 0px;
-    margin-bottom: 12px;
-}
-
-.css-f66boz-BackStatus-BackStatusUnchanged-badge-textBadge-textBadge-textBadgeSuccess-textBadgeSuccess {
+[class*="-BackStatusUnchanged"] {
     margin-top: 6px;
     font-size: 13px;
     line-height: 1;
@@ -127,37 +99,7 @@ a,.css-b18hzq-AppHeaderNavLink-AppHeaderButton-button-button-buttonActive-button
     color: rgb(86, 0, 79);
 }
 
-.css-19erytg-CollectionTopNewButton-button-button-default-default-gray-gray {
-    border: 0px;
-    border-radius: 20px;
-    cursor: pointer;
-    box-shadow: rgba(68, 74, 87, 0.15) 0px 4px 12px 0px, rgba(68, 74, 87, 0.25) 0px 1px 3px 0px;
-    height: 36px;
-    line-height: 36px;
-    font-weight: 500;
-    background-color: rgb(121, 27, 121);
-    color: rgb(255, 255, 255);
-    padding: 0px 30px;
-}
-
-.css-1qpwgo3-StyledDropdownButton-button-button-default-default-caret-caret-caretDown-caretDown-DropdownButton-noOverflow-PublishButton {
-    border: 0px;
-    border-radius: 20px;
-    cursor: pointer;
-    height: 36px;
-    line-height: 36px;
-    font-weight: 500;
-    padding: 0px 40px 0px 20px;
-    color: rgb(255, 255, 255);
-    display: block;
-    position: relative;
-    overflow: hidden;
-    white-space: nowrap;
-    text-overflow: ellipsis;
-    background-color: rgb(165, 23, 184);
-}
-
-.css-p8138j-FieldLabel-fieldLabel-fieldLabel {
+.css-p8138j-FieldLabel-fieldLabel-fieldLabel /* default state only */ {
     font-size: 12px;
     text-transform: uppercase;
     font-weight: 600;
@@ -172,131 +114,63 @@ a,.css-b18hzq-AppHeaderNavLink-AppHeaderButton-button-button-buttonActive-button
     position: relative;
 }
 
-
-
-/* icon  */ 
-
-/* Hide the default SVG icons */
-.e1jeq5dr1 svg {
+/* Icons: hide Decap's SVGs, draw Font Awesome glyphs instead */
+[class*="-IconWrapper"] svg {
     display: none;
-  }
-  
-  /* Add custom icons using Font Awesome */
-  .e1jeq5dr1 {
+}
+
+[class*="-IconWrapper"] {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     width: 24px;
     height: 24px;
     margin-right: 8px;
-  }
-  
-  .e1jeq5dr1::before {
+}
+
+[class*="-IconWrapper"]::before {
     font-family: 'Font Awesome 6 Free';
     font-weight: 900;
     font-size: 16px;
     line-height: 1;
-  }
-  
-  /* Styles for all navigation links */
-  .e1t18l340 {
+}
+
+[class*="-SidebarNavLink"] {
     display: flex;
     align-items: center;
-  }
-  
-  /* Contents icon */
-  [href="#/"] .e1jeq5dr1::before {
+}
+
+/* Contents icon */
+[href="#/"] [class*="-IconWrapper"]::before {
     content: '\f15c'; /* fa-file-lines */
-  }
-  
-  /* Media icon */
-  [class*="AppHeaderButton"] .e1jeq5dr1::before {
+}
+
+/* Media icon (also wins on Contents, which shares the AppHeaderButton name) */
+[class*="AppHeaderButton"] [class*="-IconWrapper"]::before {
     content: '\f03e'; /* fa-image */
-  }
-  
-  /* Quick add icon */
-  .e1rbzf6g1 {
+}
+
+/* "+" in front of the Contents / Media nav */
+[class*="-AppHeaderNavList"] {
     display: inline-flex;
     align-items: center;
-  }
-  
-  .e1rbzf6g1::before {
+}
+
+[class*="-AppHeaderNavList"]::before {
     font-family: 'Font Awesome 6 Free';
     font-weight: 900;
     content: '\f067'; /* fa-plus */
     margin-right: 5px;
     font-size: 14px;
-  }
-  
-  /* Avatar placeholder icon */
-  .e1gt62yu2 {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 32px;
-    height: 32px;
-    background-color: #1E2532;
-    border-radius: 50%;
-  }
-  
-  .e1gt62yu2::before {
-    font-family: 'Font Awesome 6 Free';
-    font-weight: 900;
-    content: '\f007'; /* fa-user */
-    font-size: 18px;
-    color: white;
-  }
-  
-  /* Home icon */
-  [data-testid="home"] .e1jeq5dr1::before {
-    content: '\f015';
-  }
-  
-  /* 
-  [data-testid="pages"] .e1jeq5dr1::before {
-    content: '\f15c';
-  }
-  */
-  /* FAQ Pages icon */
-  [data-testid="faqs"] .e1jeq5dr1::before {
-    content: '\f059';
-  }
-  
-  /* Blog List icon */
-  [data-testid="blogs"] .e1jeq5dr1::before {
-    content: '\f781';
-  }
-  
-  /* Blog Posts icon */
-  [data-testid="post"] .e1jeq5dr1::before {
-    content: '\f5ad';
-  }
-  
-  /* Timeline icon */
-  [data-testid="timeline"] .e1jeq5dr1::before {
-    content: '\f783';
-  }
-  
-  /* Site Settings icon */
-  [data-testid="settings"] .e1jeq5dr1::before {
-    content: '\f013';
-  }
-  
+}
 
-  .css-5804dk-ViewControlsSection {
+/* List / grid view buttons */
+[class*="-ViewControlsSection"] {
     display: flex;
     align-items: center;
-  }
-  
- 
-/* Style for the button container */
-.css-5804dk-ViewControlsSection {
-    display: flex;
-    align-items: center;
-  }
-  
-  /* Style for the buttons */
-  .evv1i7c0 {
+}
+
+[class*="-ViewControlsButton"] {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -306,171 +180,83 @@ a,.css-b18hzq-AppHeaderNavLink-AppHeaderButton-button-button-buttonActive-button
     cursor: pointer;
     font-size: 14px;
     line-height: 1;
-  }
-  
-  /* Add custom icons using Font Awesome */
-  .evv1i7c0 .e1jeq5dr1 {
+}
+
+[class*="-ViewControlsButton"] [class*="-IconWrapper"] {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     margin-right: 6px;
-  }
-  
-  .evv1i7c0 .e1jeq5dr1::before {
+}
+
+[class*="-ViewControlsButton"] [class*="-IconWrapper"]::before {
     font-family: 'Font Awesome 6 Free';
     font-weight: 900;
     font-size: 14px;
     line-height: 1;
-  }
-  
-  /* List view icon (first button) */
-  .evv1i7c0:first-child .e1jeq5dr1::before {
+}
+
+[class*="-ViewControlsButton"]:first-child [class*="-IconWrapper"]::before {
     content: '\f03a'; /* fa-list */
-  }
-  
-  /* Grid view icon (second button) */
-  .evv1i7c0:last-child .e1jeq5dr1::before {
+}
+
+[class*="-ViewControlsButton"]:last-child [class*="-IconWrapper"]::before {
     content: '\f00a'; /* fa-th */
-  }
-  
-  /* Active button state */
-  .evv1i7c0.css-6akal5-ViewControlsButton-button-button {
+}
+
+.css-6akal5-ViewControlsButton-button-button /* inactive view button */ {
     background-color: #e6e6e6;
-  }
-  
-  /* Ensure text and icon are vertically centered */
-  .evv1i7c0 span {
+}
+
+[class*="-ViewControlsButton"] span {
     display: inline-flex;
     align-items: center;
-  }
+}
 
-
-  .e1nx103k7:hover {
-    background-color: #f0f0f0;
-  }
-  
-  /* Hide the default SVG icons */
-  .e1nx103k7 .e1jeq5dr1 svg {
-    display: none;
-  }/* Style for the buttons */
-.e1nx103k7 {
-    display: flex;
+/* List widget item buttons: edit / drag / delete */
+button[class*="-TopBarButton"] [class*="-IconWrapper"],
+[class*="-DragIconContainer"] [class*="-IconWrapper"] {
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 40px;
-    height: 40px;
-    margin: 0 4px;
-    padding: 0;
-    background: none;
-    border: 1px solid #e0e0e0;
-    border-radius: 50%;
-    margin-top: 5px;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
-  }
-  
-  .e1nx103k7:hover {
-    background-color: #f0f0f0;
-  }
-  
-  /* Style for the icon wrapper */
-  .e1nx103k7 .e1jeq5dr1 {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    height: 100%;
-  }
-  
-  /* Add custom icons using Font Awesome */
-  .e1nx103k7 .e1jeq5dr1::before {
+    width: 24px;
+    height: 24px;
+}
+
+button[class*="-TopBarButton"] [class*="-IconWrapper"]::before,
+[class*="-DragIconContainer"] [class*="-IconWrapper"]::before {
     font-family: 'Font Awesome 6 Free';
     font-weight: 900;
-    font-size: 18px;
-    line-height: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    height: 100%;
-    color: #b52ab9;
-  }
-  
-  /* Toggle preview icon */
-  .e1nx103k7[title="Toggle preview"] .e1jeq5dr1::before {
-    content: '\f06e'; /* fa-eye */
-    padding-left: 5px;
-  }
-  
-  /* Sync scrolling icon */
-  .e1nx103k7[title="Sync scrolling"] .e1jeq5dr1::before {
-    content: '\f021'; /* fa-sync */
-    padding-left: 5px;
-  }
-  
-  /* Active button state */
-  .e1nx103k7.css-13o1h2c-ButtonRound-button-button-EditorToggle {
-    background-color: #e6e6e6;
-  }
-
-/* Hide the default SVG icons */
-.e11ki7in2 .e1jeq5dr1 svg,
-.e11ki7in1 .e1jeq5dr1 svg {
-  display: none;
+    font-size: 16px;
 }
 
-/* Style for the icon wrapper */
-.e11ki7in2 .e1jeq5dr1,
-.e11ki7in1 .e1jeq5dr1 {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 24px;
-  height: 24px;
+button[class*="-TopBarButton"]:first-child [class*="-IconWrapper"]::before {
+    content: '\f044'; /* fa-pen-to-square */
 }
 
-/* Add custom icons using Font Awesome */
-.e11ki7in2 .e1jeq5dr1::before,
-.e11ki7in1 .e1jeq5dr1::before {
-  font-family: 'Font Awesome 6 Free';
-  font-weight: 900;
-  font-size: 16px;
+[class*="-DragIconContainer"] [class*="-IconWrapper"]::before {
+    content: '\f0c9'; /* fa-bars */
 }
 
-/* Edit icon (left side) */
-.e11ki7in2:first-child .e1jeq5dr1::before {
-  content: '\f044'; /* fa-pen-to-square (edit icon) */
+button[class*="-TopBarButton"]:last-child [class*="-IconWrapper"]::before {
+    content: '\f00d'; /* fa-times */
 }
 
-/* Drag handle icon (middle) */
-.e11ki7in1 .e1jeq5dr1::before {
-  content: '\f0c9'; /* fa-bars */
+button[class*="-TopBarButton"],
+[class*="-DragIconContainer"] {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
 }
 
-/* Delete icon (right side) */
-.e11ki7in2:last-child .e1jeq5dr1::before {
-  content: '\f00d'; /* fa-times */
+button[class*="-TopBarButton"]:hover,
+[class*="-DragIconContainer"]:hover {
+    background-color: rgba(0, 0, 0, 0.05);
 }
 
-/* Adjust button styles if needed */
-.e11ki7in2,
-.e11ki7in1 {
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: 4px;
-}
-
-/* Hover effect */
-.e11ki7in2:hover,
-.e11ki7in1:hover {
-  background-color: rgba(0, 0, 0, 0.05);
-}
-  
-
-/* icon  */ 
-
-.css-gtrr8n-ListCard-card-card {
+/* Cards */
+[class*="-ListCard-"] {
     box-shadow: rgba(68, 74, 87, 0.05) 0px 2px 6px 0px, rgba(68, 74, 87, 0.1) 0px 1px 3px 0px;
     border-radius: 20px;
     background-color: rgb(255, 255, 255);
@@ -480,9 +266,19 @@ a,.css-b18hzq-AppHeaderNavLink-AppHeaderButton-button-button-buttonActive-button
     overflow: hidden;
 }
 
+[class*="-GridCard-"] {
+    box-shadow: rgba(68, 74, 87, 0.05) 0px 2px 6px 0px, rgba(68, 74, 87, 0.1) 0px 1px 3px 0px;
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+    flex: 0 0 335px;
+    height: 240px;
+    overflow: hidden;
+    margin-left: 12px;
+    margin-bottom: 16px;
+}
 
-
-.css-83wr9v {
+/* Text inputs in the editor */
+[class*="-ControlContainer"] > .css-83wr9v {
     display: block;
     width: 100%;
     padding: 16px 20px;
@@ -499,72 +295,39 @@ a,.css-b18hzq-AppHeaderNavLink-AppHeaderButton-button-button-buttonActive-button
     line-height: 1.5;
 }
 
-.css-8hjyv3-DropdownList-dropdownList-dropdownList-DropdownList-DropdownList {
-    box-shadow: rgba(68, 74, 87, 0.15) 0px 4px 12px 0px, rgba(68, 74, 87, 0.25) 0px 1px 3px 0px;
-    background-color: rgb(248, 245, 245);
-    border-radius: 20px;
-    overflow: hidden;
-    margin: 0px;
-    position: absolute;
-    min-width: 100%;
-    z-index: 299;
-    width: 160px;
-    top: 30px;
-    left: 0px;
-    right: auto;
-}
-
-  .css-1b9y7ug-CollectionTopContainer-card-card-cardTop-cardTop {
-    box-shadow: rgba(68, 74, 87, 0.05) 0px 2px 6px 0px, rgba(68, 74, 87, 0.1) 0px 1px 3px 0px;
-    border-radius: 20px;
-    background-color: rgb(255, 255, 255);
-    width: 682px;
-    max-width: 100%;
-    padding: 18px 20px;
-    margin-bottom: 22px;
-}
-
-
-.css-1vi2l7h-GridCard-card-card {
-    box-shadow: rgba(68, 74, 87, 0.05) 0px 2px 6px 0px, rgba(68, 74, 87, 0.1) 0px 1px 3px 0px;
-    border-radius: 20px;
-    background-color: rgb(255, 255, 255);
-    flex: 0 0 335px;
-    height: 240px;
-    overflow: hidden;
-    margin-left: 12px;
-    margin-bottom: 16px;
-}
-
-  .css-39fnji-LoginButton-button-button-default-default-gray-gray {
+[class*="-LoginButton"] {
     border: 0px;
     border-radius: 5px;
     cursor: pointer;
-    box-shadow: rgba(68, 74, 87, 0.15) 0px 4px 12px 0px, rgba(68, 74, 87, 0.25) 0px 1px 3px 0px;
+    box-shadow: rgba(213, 216, 223, 0.877) 0px 4px 12px 0px, rgba(68, 74, 87, 0.25) 0px 1px 3px 0px;
     height: 36px;
+    width: 120px;
     line-height: 36px;
     font-weight: 500;
-    background-color: #6a1b9a; 
-    color:#dfcee2;
-    padding: 10px 30px;
-    margin-top: 0px;
-    display: flex
-;
-    -webkit-box-align: center;
+    text-align: center;
+    background-color: rgb(204, 37, 154);
+    color: rgb(255, 255, 255);
+    padding: 0 30px;
+    margin-top: 40px;
+    font-size: 22px;
+    display: flex;
     align-items: center;
     position: relative;
 }
-.css-rdgl1o-IconWrapper-DecapLogoIcon {
+
+/* Login page: museum logo and title in place of the Decap logo */
+[class*="-PageLogoIcon"] {
     position: relative;
     width: 100%;
-    max-width: 600px; /* Atur lebar maksimum sesuai kebutuhan */
-    margin: 0 auto; /* Posisikan di tengah */
-    padding: 60px 20px 20px; /* Tambahkan padding atas untuk logo */
+    height: auto;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 60px 20px 20px;
     text-align: center;
     box-sizing: border-box;
 }
 
-.css-rdgl1o-IconWrapper-DecapLogoIcon::before {
+[class*="-PageLogoIcon"]::before {
     content: "";
     background-image: url('logo.png');
     background-repeat: no-repeat;
@@ -580,19 +343,18 @@ a,.css-b18hzq-AppHeaderNavLink-AppHeaderButton-button-button-buttonActive-button
     overflow: hidden;
 }
 
-
-.css-rdgl1o-IconWrapper-DecapLogoIcon::after {
+[class*="-PageLogoIcon"]::after {
     content: "Early Ford V-8 Foundation Museum CMS";
     white-space: pre-line;
     display: block;
     width: 100%;
-    margin-top: 10px; 
+    margin-top: 10px;
     text-align: center;
     font-weight: bold;
     line-height: 1.5;
-    font-size: 32px; 
+    font-size: 32px;
     font-family: "Oswald", serif;
-    text-shadow: 
+    text-shadow:
         1px 1px 0 #fff,
         -1px -1px 0 #fff,
         1px -1px 0 #fff,
@@ -600,46 +362,7 @@ a,.css-b18hzq-AppHeaderNavLink-AppHeaderButton-button-button-buttonActive-button
         2px 2px 5px rgba(255, 255, 255, 0.7);
 }
 
-
-
-
-.css-39fnji-LoginButton-button-button-default-default-gray-gray {
-    border: 0px;
-    border-radius: 5px;
-    cursor: pointer;
-    box-shadow: rgba(213, 216, 223, 0.877) 0px 4px 12px 0px, rgba(68, 74, 87, 0.25) 0px 1px 3px 0px;
-    height: 36px;
-    width: 120px;
-    line-height: 36px;
-    font-weight: 500;
-    text-align: center;
-    background-color: rgb(204, 37, 154);
-    color: rgb(255, 255, 255);
-    padding: 0 30px;
-    margin-top: 40px;
-    font-size: 22px;
-    display: flex
-;
-    -webkit-box-align: center;
-    align-items: center;
-    position: relative;
-}
-
 header {border-radius: 20px; margin:8px;}
-
-.css-102us41-SidebarContainer-card-card {
-    box-shadow: rgba(68, 74, 87, 0.05) 0px 2px 6px 0px, rgba(68, 74, 87, 0.1) 0px 1px 3px 0px;
-    border-radius: 25px;
-    background-color: rgb(255, 255, 255);
-    width: 250px;
-    padding: 8px 0px 12px;
-    position: fixed;
-    max-height: calc(-112px + 100vh);
-    display: flex
-;
-    flex-direction: column;
-}
-
 
 
   ::-webkit-scrollbar {
@@ -658,3 +381,4 @@ header {border-radius: 20px; margin:8px;}
   ::-webkit-scrollbar-thumb:hover {
     background: var(--primary-color);
   }
+
