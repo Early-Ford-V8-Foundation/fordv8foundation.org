@@ -300,8 +300,9 @@ button[class*="-TopBarButton"]:hover,
     border-radius: 5px;
     cursor: pointer;
     box-shadow: rgba(213, 216, 223, 0.877) 0px 4px 12px 0px, rgba(68, 74, 87, 0.25) 0px 1px 3px 0px;
-    height: 36px;
-    width: 120px;
+    min-height: 36px;
+    width: auto;
+    white-space: nowrap;
     line-height: 36px;
     font-weight: 500;
     text-align: center;
@@ -316,7 +317,7 @@ button[class*="-TopBarButton"]:hover,
 }
 
 /* Login page: museum logo and title in place of the Decap logo */
-[class*="-PageLogoIcon"] {
+[class*="-DecapLogoIcon"] {
     position: relative;
     width: 100%;
     height: auto;
@@ -327,23 +328,22 @@ button[class*="-TopBarButton"]:hover,
     box-sizing: border-box;
 }
 
-[class*="-PageLogoIcon"]::before {
+[class*="-DecapLogoIcon"]::before {
     content: "";
     background-image: url('logo.png');
     background-repeat: no-repeat;
     background-position: center;
-    background-size: cover;
+    background-size: contain;
     position: absolute;
-    width: 80px;
-    height: 80px;
-    border-radius: 50%;
+    width: 186px;
+    height: 100px;
     left: 50%;
-    top: -80px;
+    top: -100px;
     transform: translateX(-50%);
     overflow: hidden;
 }
 
-[class*="-PageLogoIcon"]::after {
+[class*="-DecapLogoIcon"]::after {
     content: "Early Ford V-8 Foundation Museum CMS";
     white-space: pre-line;
     display: block;
