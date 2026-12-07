@@ -242,10 +242,10 @@ motors:
     logo: /img/logos.jpg
     title: Museum Select Motors
     info: "Museum Select Motors is a service garage and an auto dealership on our campus
-that will help you sell your vehicle for an 8% consignment rate! We sell any make,
-model or year, although we do typically have more classic cars in our inventory.
-Click the link to the official MSM website to view current inventory, read how
-consignments work, and even make appointments with the service garage!"
+      that will help you sell your vehicle for an 8% consignment rate! We sell any make,
+      model or year, although we do typically have more classic cars in our inventory.
+      Click the link to the official MSM website to view current inventory, read how
+      consignments work, and even make appointments with the service garage!"
     button: Visit Museum Select Motors
     url: https://www.museumselectmotors.com/
 
@@ -272,12 +272,12 @@ collections:
     title: Our Collections
     bakcground: "/img/collectionsa.jpg"
     text: "We have a gorgeous collection of flathead V-8’s from 1932-1953, including 3
-tractors, a speed shop, a replica 1936 car dealership featuring the stainless steel
-sedan, and a great variety of commercial trucks! Over 65 automobiles in all! Most
-of these have been donated, with a few on loan. There are no ropes around the
-car, so you can get closer to peek inside- although please do not touch them. Take
-all the photos you would like! Plan on at least 45 minutes to truly enjoy these
-automobiles."
+      tractors, a speed shop, a replica 1936 car dealership featuring the stainless steel
+      sedan, and a great variety of commercial trucks! Over 65 automobiles in all! Most
+      of these have been donated, with a few on loan. There are no ropes around the
+      car, so you can get closer to peek inside- although please do not touch them. Take
+      all the photos you would like! Plan on at least 45 minutes to truly enjoy these
+      automobiles."
     button: Visit Collections
     url: /collections/
 

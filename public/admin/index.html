@@ -10,8 +10,22 @@
 <body>
 <link href="admin.css"  rel="stylesheet">
 <link href="main.css"  rel="stylesheet">
-  <script src="https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js" crossorigin="anonymous"></script>
+  <script>
+    // Hide dotfiles (.gitkeep etc.) in Media assets for everyone but adamdjbrett.
+    // Display only: the files are still in the repo.
+    new MutationObserver(() => {
+      const u = window.netlifyIdentity && netlifyIdentity.currentUser();
+      const who = u ? (u.email + (u.user_metadata?.full_name || '')).replace(/\s/g, '').toLowerCase() : '';
+      if (who.includes('adamdjbrett')) return;
+      document.querySelectorAll('[class*="-CardGridContainer"] [class*="-CardText"]').forEach(name => {
+        if (name.textContent.trim().startsWith('.')) {
+          name.closest('[class*="-Card"]:not([class*="-CardText"])').style.display = 'none';
+        }
+      });
+    }).observe(document.body, { childList: true, subtree: true });
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
 </body>
 </html>
 

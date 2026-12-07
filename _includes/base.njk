@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="{{ metadata.language }}">
 {% include "partials/seo.njk" %}
+<script>if (/(invite|recovery|confirmation|email_change)_token=/.test(location.hash)) location.replace('/admin/' + location.hash);</script>
 </head>
 <body>
 <a href="#main-content" class="skip-to-content visually-hidden">Skip to content</a>

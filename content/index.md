@@ -7,14 +7,14 @@ image: /img/logo.png
 header: 
  title: "Early Ford V-8 Foundation Museum"
  text: "We are a one of a kind museum featuring Henry Ford’s flathead engine era 1932-
-1953. You will find a great variety of automobiles, from woodies to Lincoln
-Zephyrs, from panel delivery trucks to large commercial trucks, from 1932
-cabriolets to 1953 two-toned sedans. Other special attractions include Ford
-tractors, a speed shop, mechanics garage, and a replica 1936 Ford dealership
-featuring every model Henry put out that year, including the beautiful stainless
-steel sedan on the turn table! No ropes means you can get closer to these
-automobiles, although we ask you not touch them. Take all the photos you want!
-Plan on at least 45 minutes to enjoy over 65 autos."
+   1953. You will find a great variety of automobiles, from woodies to Lincoln
+   Zephyrs, from panel delivery trucks to large commercial trucks, from 1932
+   cabriolets to 1953 two-toned sedans. Other special attractions include Ford
+   tractors, a speed shop, mechanics garage, and a replica 1936 Ford dealership
+   featuring every model Henry put out that year, including the beautiful stainless
+   steel sedan on the turn table! No ropes means you can get closer to these
+   automobiles, although we ask you not touch them. Take all the photos you want!
+   Plan on at least 45 minutes to enjoy over 65 autos."
  blockquote: '"Flatheads Forever"....Preserving 1932 -1953 Ford V-8 History!'
  image: 
   slider1: "/img/ford1.webp"
@@ -56,10 +56,10 @@ membership:
  image: /img/ford4.webp
  info: 
   - text: "For only $25 a year you can become a member of our foundation, helping to
-preserve our collection and contribute to our educational programs. Membership
-includes unlimited free museum entrance for you and a guest, access to our
-archival library, newsletter, discounted fall swap meet space, and opportunities to
-serve and engage with like-minded car enthusiasts! Click here to join today!"
+      preserve our collection and contribute to our educational programs. Membership
+      includes unlimited free museum entrance for you and a guest, access to our
+      archival library, newsletter, discounted fall swap meet space, and opportunities to
+      serve and engage with like-minded car enthusiasts! Click here to join today!"
  button: 
   text: Become a Member
   url: /

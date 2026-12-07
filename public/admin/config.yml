@@ -49,6 +49,13 @@ collections:
               - {label: "Title", name: "title", widget: "string"}
               - {label: "URL", name: "url", widget: "string"}
           
+          - label: "Nav Museum Select Motors"
+            name: "nav_museum"
+            widget: "object"
+            fields:
+              - {label: "Nav", name: "nav", widget: "string"}
+              - {label: "URL", name: "url", widget: "string"}
+          
           - label: "Nav1"
             name: "nav1"
             widget: "object"
@@ -116,6 +123,7 @@ collections:
             widget: "object"
             fields:
               - {label: "Title", name: "title", widget: "string"}
+              - {label: "Sub Title", name: "sub_title", widget: "string", required: false}
               - label: "Nav4_1"
                 name: "nav4_1"
                 widget: "object"
@@ -222,7 +230,7 @@ collections:
               - {label: "Text", name: "text", widget: "text"}
               - {label: "Address", name: "address", widget: "string"}
               - {label: "Phone", name: "phone", widget: "string"}
-              - {label: "Email", name: "email", widget: "string"}
+              - {label: "Email", name: "email", widget: "string", required: false}
               - {label: "URL", name: "url", widget: "string"}
           
           - label: "News"
@@ -245,6 +253,7 @@ collections:
               - {label: "Image", name: "image", widget: "string"}
               - {label: "Logo", name: "logo", widget: "string"}
               - {label: "Title", name: "title", widget: "string"}
+              - {label: "Info", name: "info", widget: "text", required: false}
               - {label: "Button", name: "button", widget: "string"}
               - {label: "URL", name: "url", widget: "string"}
           
@@ -262,7 +271,7 @@ collections:
             widget: "object"
             fields:
               - {label: "Title", name: "title", widget: "string"}
-              - {label: "Background", name: "background", widget: "image", required: false}
+              - {label: "Background", name: "bakcground", widget: "image", required: false}
               - {label: "Text", name: "text", widget: "text"}
               - {label: "Button", name: "button", widget: "string"}
               - {label: "URL", name: "url", widget: "string"}
@@ -454,7 +463,7 @@ collections:
                 fields:
                   - {label: "Title", name: "title", widget: "string"}
                   - {label: "Image", name: "image", widget: "image"}
-                  - {label: "Icon", name: "text", widget: "string"}
+                  - {label: "Icon", name: "icon", widget: "string"}
                   - {label: "URL", name: "url", widget: "string"}
               - label: "Map2"
                 name: "map2"
@@ -462,7 +471,7 @@ collections:
                 fields:
                   - {label: "Title", name: "title", widget: "string"}
                   - {label: "Image", name: "image", widget: "image"}
-                  - {label: "Icon", name: "text", widget: "string"}
+                  - {label: "Icon", name: "icon", widget: "string"}
                   - {label: "URL", name: "url", widget: "string"}
           
           - {label: "Show Motors", name: "show_motors", widget: "boolean", required: false}
@@ -510,11 +519,6 @@ collections:
           - {label: "Description", name: "description", widget: "string"}
           - {label: "Layout", name: "layout", widget: "hidden", default: "design/adopts.njk"}
           - {label: "Image", name: "image", widget: "image", required: false}
-          - label: "Pagination"
-            name: "pagination"
-            widget: "object"
-            fields:
-              - {label: "Size", name: "size", widget: "number"}
           - label: "Button"
             name: "button"
             widget: "object"
@@ -539,7 +543,7 @@ collections:
       - {label: "Title", name: "title", widget: "string"}
       - {label: "Model Year", name: "model_year", widget: "number", value_type: "int"}
       - {label: "Description", name: "description", widget: "string"}
-      - {label: "Car Name", name: "car_name", widget: "string"}
+      - {label: "Car Name", name: "car_name", widget: "string", required: false}
       - {
          label: "Status",
          name: "status",
@@ -629,10 +633,67 @@ collections:
               - {label: "Title", name: "title", widget: "string"}
               - {label: "URL Link", name: "url", widget: "string"}
               - {label: "Image", name: "image", widget: "image"}
+          - label: "Floyd Motors"
+            name: "floyd"
+            widget: "object"
+            required: false
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "URL Link", name: "url", widget: "string"}
+              - {label: "Image", name: "image", widget: "image"}
+          - label: "Speed Shop"
+            name: "speedshop"
+            widget: "object"
+            required: false
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "URL Link", name: "url", widget: "string"}
+              - {label: "Image", name: "image", widget: "image"}
+          - label: "Tractors"
+            name: "tractors"
+            widget: "object"
+            required: false
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "URL Link", name: "url", widget: "string"}
+              - {label: "Image", name: "image", widget: "image"}
+          - label: "Trucks"
+            name: "trucks"
+            widget: "object"
+            required: false
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "URL Link", name: "url", widget: "string"}
+              - {label: "Image", name: "image", widget: "image"}
+          - label: "Garage"
+            name: "garage"
+            widget: "object"
+            required: false
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "URL Link", name: "url", widget: "string"}
+              - {label: "Image", name: "image", widget: "image"}
+          - label: "Engines"
+            name: "engines"
+            widget: "object"
+            required: false
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "URL Link", name: "url", widget: "string"}
+              - {label: "Image", name: "image", widget: "image"}
+          - label: "Toys"
+            name: "toys"
+            widget: "object"
+            required: false
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "URL Link", name: "url", widget: "string"}
+              - {label: "Image", name: "image", widget: "image"}
           - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: false, required: false}
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", required: false}
           - {label: "Show Partner", name: "show_partner", widget: "boolean", required: false}
           - {label: "Show Motors", name: "show_motors", widget: "boolean", required: false}
+          - {label: "Show Nearby", name: "show_nearby", widget: "boolean", default: false, required: false}
 #          - {label: "Body", name: "body", widget: "markdown", required: false}
 
   - name: "collect1930"
@@ -655,6 +716,7 @@ collections:
           - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: false, required: false}
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", required: false}
           - {label: "Show Partner", name: "show_partner", widget: "boolean", required: false}
+          - {label: "Show Nearby", name: "show_nearby", widget: "boolean", default: false, required: false}
 
   - name: "collections_1930"
     label: "Collections 1930s Gallery"
@@ -697,6 +759,7 @@ collections:
           - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: false, required: false}
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", required: false}
           - {label: "Show Partner", name: "show_partner", widget: "boolean", required: false}
+          - {label: "Show Nearby", name: "show_nearby", widget: "boolean", default: false, required: false}
 
   - name: "collections_1940"
     label: "Collections 1940s Gallery"
@@ -739,6 +802,7 @@ collections:
           - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: false, required: false}
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", required: false}
           - {label: "Show Partner", name: "show_partner", widget: "boolean", required: false}
+          - {label: "Show Nearby", name: "show_nearby", widget: "boolean", default: false, required: false}
 
   - name: "collections_1950"
     label: "Collections 1950s Gallery"
@@ -790,6 +854,7 @@ collections:
           - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: false, required: false}
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", required: false}
           - {label: "Show Partner", name: "show_partner", widget: "boolean", required: false}
+          - {label: "Show Nearby", name: "show_nearby", widget: "boolean", default: false, required: false}
 
   - name: "collections_floyd"
     label: "Collections Floyd Gallery"
@@ -833,6 +898,7 @@ collections:
           - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: false, required: false}
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", required: false}
           - {label: "Show Partner", name: "show_partner", widget: "boolean", required: false}
+          - {label: "Show Nearby", name: "show_nearby", widget: "boolean", default: false, required: false}
 
   - name: "collections_speed_shop"
     label: "Collections Speed Shop Gallery"
@@ -875,6 +941,7 @@ collections:
           - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: false, required: false}
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", required: false}
           - {label: "Show Partner", name: "show_partner", widget: "boolean", required: false}
+          - {label: "Show Nearby", name: "show_nearby", widget: "boolean", default: false, required: false}
 
   - name: "collections_tractors"
     label: "Collections Tractors Gallery"
@@ -918,6 +985,7 @@ collections:
           - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: false, required: false}
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", required: false}
           - {label: "Show Partner", name: "show_partner", widget: "boolean", required: false}
+          - {label: "Show Nearby", name: "show_nearby", widget: "boolean", default: false, required: false}
 
   - name: "collections_trucks"
     label: "Collections Trucks Gallery"
@@ -960,6 +1028,7 @@ collections:
           - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: false, required: false}
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", required: false}
           - {label: "Show Partner", name: "show_partner", widget: "boolean", required: false}
+          - {label: "Show Nearby", name: "show_nearby", widget: "boolean", default: false, required: false}
 
   - name: "collections_garage"
     label: "Collections Garage Gallery"
@@ -1003,6 +1072,7 @@ collections:
           - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: false, required: false}
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", required: false}
           - {label: "Show Partner", name: "show_partner", widget: "boolean", required: false}
+          - {label: "Show Nearby", name: "show_nearby", widget: "boolean", default: false, required: false}
 
   - name: "collections_engines"
     label: "Collections Engines Gallery"
@@ -1045,6 +1115,7 @@ collections:
           - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: false, required: false}
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", required: false}
           - {label: "Show Partner", name: "show_partner", widget: "boolean", required: false}
+          - {label: "Show Nearby", name: "show_nearby", widget: "boolean", default: false, required: false}
 #          - {label: "Body", name: "body", widget: "markdown", required: false}
 
   - name: "collections_v8_post"
@@ -1090,6 +1161,7 @@ collections:
           - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: false, required: false}
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", required: false}
           - {label: "Show Partner", name: "show_partner", widget: "boolean", required: false}
+          - {label: "Show Nearby", name: "show_nearby", widget: "boolean", default: false, required: false}
 
   - name: "collections_toys"
     label: "Collections Toys Gallery"
@@ -1132,6 +1204,7 @@ collections:
           - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: false, required: false}
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", required: false}
           - {label: "Show Partner", name: "show_partner", widget: "boolean", required: false}
+          - {label: "Show Nearby", name: "show_nearby", widget: "boolean", default: false, required: false}
 
   - name: "event_center_pages"
     label: "J. Windle Event Center"
@@ -1186,6 +1259,7 @@ collections:
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", default: false}
           - {label: "Show Motors", name: "show_motors", widget: "boolean", default: false}
           - {label: "Show Partner", name: "show_partner", widget: "boolean", default: false}
+          - {label: "Body", name: "body", widget: "markdown", required: false}
 
 
   - name: "reservation_pages"
@@ -1258,6 +1332,7 @@ collections:
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", required: false}
           - {label: "Show Partner", name: "show_partner", widget: "boolean", required: false}
           - {label: "Show Motors", name: "show_motors", widget: "boolean", required: false}
+          - {label: "Show Nearby", name: "show_nearby", widget: "boolean", default: false, required: false}
           - {label: "Body", name: "body", widget: "markdown", required: false}
 
   - name: "windle_event_galleries"
@@ -1369,7 +1444,7 @@ collections:
     fields:
       - {label: "Title", name: "title", widget: "string"}
       - {label: "Description", name: "description", widget: "text"}
-      - {label: "Layout", name: "layout", widget: "select", options: ["donate.njk", "donate2.njk"], default: "donate.njk"}
+      - {label: "Layout", name: "layout", widget: "select", options: ["donate.njk", "donate2.njk"], default: "donate.njk", required: false}
       - {label: "Date", name: "date", widget: "datetime"}
       - {label: "Image", name: "image", widget: "image", required: false}
       - label: "Author"
@@ -1511,6 +1586,7 @@ collections:
       - label: "Cost"
         name: "cost"
         widget: "list"
+        required: false
         fields:
           - {label: "Info", name: "info", widget: "string"}
           - {label: "Price", name: "price", widget: "string"}
@@ -1798,7 +1874,7 @@ collections:
     slug: "{{slug}}"
     fields:
       - {label: "Title", name: "title", widget: "string"}
-      - {label: "Description", name: "description", widget: "text"}
+      - {label: "Description", name: "description", widget: "text", required: false}
       - {label: "Image", name: "image", widget: "image", required: false}
       - {label: "Show Gallery Image", name: "show_gallery", widget: "boolean", default: true}
       - {label: "Gallery Title", name: "gallery_title", widget: "string", required: false}
@@ -1943,20 +2019,22 @@ collections:
       - {label: "Description", name: "description", widget: "string"}
       - {label: "Date", name: "date", widget: "datetime"}
       - {label: "Image", name: "image", widget: "image", required: false}
-#      - label: "Social"
-#        name: "social"
-#        widget: "list"
-#        fields:
-#          - {label: "Title", name: "title", widget: "string"}
-#          - {label: "Icon", name: "icon", widget: "string"}
-#          - {label: "URL", name: "url", widget: "string"}
-#      - label: "Button"
-#        name: "button"
-#        required: false
-#        widget: "object"
-#       fields:
-#          - {label: "Title", name: "title", widget: "string"}
-#          - {label: "URL", name: "url", widget: "string"}
+      - {label: "Leader", name: "leader", widget: "boolean", default: false, required: false, hint: "Shows this person in the top row of the staff page"}
+      - label: "Social"
+        name: "social"
+        widget: "list"
+        required: false
+        fields:
+          - {label: "Title", name: "title", widget: "string"}
+          - {label: "Icon", name: "icon", widget: "string", hint: "Font Awesome classes, e.g. fab fa-facebook"}
+          - {label: "URL", name: "url", widget: "string"}
+      - label: "Button"
+        name: "button"
+        widget: "object"
+        required: false
+        fields:
+          - {label: "Title", name: "title", widget: "string", required: false}
+          - {label: "Email", name: "url", widget: "string", required: false}
       - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: true, required: false}
       - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", default: true, required: false}
       - {label: "Show Partner", name: "show_partner", widget: "boolean", default: true, required: false}
@@ -2128,6 +2206,7 @@ collections:
           - {label: "Formspree ID", name: "formspree_id", widget: "string"}
           - {label: "Button Text", name: "button", widget: "string"}
           - {label: "PDF Link", name: "pdf", widget: "string"}
+          - {label: "Note", name: "note", widget: "string", required: false}
           - {label: "Permalink", name: "permalink", widget: "hidden", default: "/membership-form/"}
           - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: false, required: false}
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", default: false, required: false}
@@ -2167,7 +2246,7 @@ collections:
     files:
       - label: "New Member Page"
         name: "new_member"
-        file: "content/custom/new-meber.md"
+        file: "content/custom/new-member.md"
         fields:
           - {label: "Layout", name: "layout", widget: "hidden", default: "design/member-shop.njk"}
           - {label: "Title", name: "title", widget: "string"}
@@ -2192,6 +2271,7 @@ collections:
           - {label: "Title", name: "title", widget: "string"}
           - {label: "Description", name: "description", widget: "text"}
           - {label: "Permalink", name: "permalink", widget: "hidden", default: "/shop/"}
+          - {label: "Published", name: "published", widget: "boolean", default: true, required: false, hint: "Turn off to hide this page from the site"}
           - {label: "Show Event Article", name: "show_event_article", widget: "boolean", default: false, required: false}
           - {label: "Show Ford Store", name: "show_ford_store", widget: "boolean", default: false, required: false}
           - {label: "Show Motors", name: "show_motors", widget: "boolean", default: false, required: false}
