@@ -28,10 +28,11 @@
   },
   "devDependencies": {
     "@11ty/eleventy-navigation": "^0.3.5",
-    "@11ty/eleventy-plugin-rss": "^2.0.2",
+    "@11ty/eleventy-plugin-rss": "4.0.1",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.0",
-    "@awesome.me/buildawesome": "4.0.0-alpha.10",
+    "@awesome.me/buildawesome": "4.0.0-alpha.12",
     "cross-env": "^7.0.3",
+    "js-yaml": "5.6.2",
     "luxon": "^3.5.0",
     "markdown-it": "^14.1.0",
     "pagefind": "1.5.2",
